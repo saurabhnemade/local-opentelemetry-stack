@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+.next/
+bun.lockb
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+uv.lock
+
+# Go
+examples/go-http/go.sum
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
